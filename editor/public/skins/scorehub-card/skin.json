@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "scorehub-card",
+  "name": "maimai score hub 网站风格",
+  "author": "maimai Score Hub",
+  "version": "2.4.0",
+  "description": "Main-site dark Mantine ScoreDetailSummary + frosted charcoal comment cards paired with CAD 1:1 satin white-silver 8-button arcade ring and airy pastel diagonal backdrop.",
+  "layoutPreset": "scorehub",
+  "baseWidth": 1920,
+  "baseHeight": 1080,
+  "colors": {
+    "title": "#f1f5f9",
+    "subText": "#e5e7eb",
+    "mutedText": "#9ca3af",
+    "rating": "#f1f5f9",
+    "b15Accent": "#5eead4",
+    "b35Accent": "#38bdf8",
+    "cardBg": "rgba(28, 30, 36, 0.88)",
+    "cardBorder": "rgba(255, 255, 255, 0.10)",
+    "commentBg": "rgba(28, 30, 36, 0.86)",
+    "stageRing": "rgba(255, 255, 255, 0.16)",
+    "difficulties": {
+      "0": "#22c55e",
+      "1": "#eab308",
+      "2": "#ef4444",
+      "3": "#9941ff",
+      "4": "#b56bff"
+    }
+  },
+  "background": {
+    "mode": "gradient",
+    "blurPx": 0,
+    "brightness": 1,
+    "saturate": 1,
+    "vignetteEnabled": false,
+    "gradientStops": [
+      "#9ad8fb",
+      "#c6f4ec",
+      "#fadce9"
+    ]
+  },
+  "chartStage": {
+    "x": 136,
+    "y": 208,
+    "size": 664,
+    "clipCircle": true,
+    "backdropColor": "#07090f",
+    "ringColor": "rgba(255, 255, 255, 0.16)",
+    "ringWidth": 2
+  },
+  "scorehub": {
+    "dxStarDir": "assets/dx_stars"
+  },
+  "slideAudio": {
+    "opening": "../maigen-circle/assets/audio/opening.m4a",
+    "ending": "../maigen-circle/assets/audio/ending.m4a"
+  },
+  "slots": {
+    "rankBadge": {
+      "imageDir": "assets/badges/",
+      "visible": true
+    },
+    "statusBadges": {
+      "imageDir": "assets/badges/",
+      "visible": true
+    },
+    "commentBox": {
+      "x": 955,
+      "y": 674,
+      "width": 875,
+      "height": 310,
+      "fontSize": 32,
+      "radius": 28,
+      "color": "#e5e7eb",
+      "bgColor": "rgba(28, 30, 36, 0.86)",
+      "borderColor": "rgba(255, 255, 255, 0.10)",
+      "visible": true
+    },
+    "footer": {
+      "visible": false
+    },
+    "progressBar": {
+      "visible": true,
+      "height": 6,
+      "color": "#38bdf8",
+      "bgColor": "rgba(15, 23, 42, 0.14)"
+    }
+  }
+}
